@@ -29,7 +29,6 @@ function CreateGrid(size) {
     square.classList.add("grid-square");
 
     square.style.width = `${100 / size}%`;
-    square.style.height = `${100 / size}%`;
 
     container.appendChild(square);
 
